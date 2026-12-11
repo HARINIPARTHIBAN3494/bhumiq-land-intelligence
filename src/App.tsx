@@ -24,6 +24,7 @@ type SearchRecord = {
 
 function App() {
   const isPrivacyPage = window.location.pathname === '/privacy'
+  if (isPrivacyPage) return <PrivacyPolicy />
 
   const [villages, setVillages] = useState<VillageRecord[]>([])
   const [loadingVillages, setLoadingVillages] = useState(true)
