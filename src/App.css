@@ -1873,6 +1873,371 @@ body {
     grid-template-columns: 1fr;
   }
 }
-.bhum-home {
-  background: red !important;
+
+/* =========================================
+   BHUMIQ FINAL COLOUR & TEXT VISIBILITY FIX
+   ========================================= */
+
+/* Global */
+:root {
+  --bh-green: #176b45;
+  --bh-green-dark: #104d34;
+  --bh-text: #18352a;
+  --bh-muted: #596d61;
+  --bh-border: #dce9df;
+}
+
+body {
+  background: #f7faf8 !important;
+  color: var(--bh-text) !important;
+}
+
+/* Navigation */
+.bh-topnav,
+.bh-workspace-nav {
+  background: #fff !important;
+  color: var(--bh-text) !important;
+}
+
+.bh-nav-links a,
+.bh-workspace-links button {
+  color: #345444 !important;
+}
+
+.bh-nav-links a:hover,
+.bh-workspace-links button:hover {
+  color: var(--bh-green) !important;
+}
+
+.bh-brand strong {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-brand small {
+  color: #9a762e !important;
+}
+
+/* Buttons */
+.bh-nav-button,
+.bh-primary-btn,
+.primary-button {
+  background: var(--bh-green) !important;
+  color: #fff !important;
+  border: 1px solid var(--bh-green) !important;
+  border-radius: 8px;
+}
+
+.bh-nav-button:hover,
+.bh-primary-btn:hover,
+.primary-button:hover {
+  background: var(--bh-green-dark) !important;
+  color: #fff !important;
+}
+
+.bh-outline-btn {
+  background: #fff !important;
+  color: var(--bh-green-dark) !important;
+  border: 1px solid var(--bh-green) !important;
+  border-radius: 8px;
+}
+
+.bh-outline-btn:hover {
+  background: var(--bh-green-light) !important;
+  color: var(--bh-green-dark) !important;
+}
+
+/* Hero */
+.bh-hero {
+  background: linear-gradient(120deg, #edf7ef, #fff 55%, #e1f0e5) !important;
+}
+
+.bh-hero h1 {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-hero h1 span {
+  color: var(--bh-green) !important;
+}
+
+.bh-hero-content > p {
+  color: #52685c !important;
+}
+
+.bh-eyebrow,
+.bh-hero-note {
+  color: #53725f !important;
+}
+
+.bh-live-dot {
+  background: var(--bh-green) !important;
+}
+
+/* Map visual - readable on light background */
+.bh-map-card {
+  background: #fff !important;
+  border: 1px solid #cbded0 !important;
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(20, 70, 45, .12);
+}
+
+.bh-map-top,
+.bh-map-bottom {
+  color: #405b4a !important;
+}
+
+.bh-map-status,
+.bh-map-label {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-map-art {
+  background: #dcefe1 !important;
+}
+
+.bh-map-grid {
+  background-image:
+    linear-gradient(rgba(23,107,69,.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23,107,69,.15) 1px, transparent 1px) !important;
+}
+
+.bh-map-bottom strong {
+  color: #244b35 !important;
+}
+
+.bh-map-bottom small {
+  color: #64776a !important;
+}
+
+.bh-map-pin {
+  background: var(--bh-green) !important;
+  color: #fff !important;
+}
+
+.bh-floating-tag {
+  background: var(--bh-green) !important;
+  color: #fff !important;
+}
+
+/* Trust strip */
+.bh-trust-strip {
+  background: #fff !important;
+  color: #345444 !important;
+}
+
+/* Statistics */
+.bh-dashboard-stats {
+  background: #f3f8f4 !important;
+}
+
+.bh-stats-heading h2 {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-stats-heading p {
+  color: var(--bh-muted) !important;
+}
+
+.bh-stat-card {
+  background: #fff !important;
+  border: 1px solid var(--bh-border) !important;
+}
+
+.bh-stat-card span,
+.bh-stat-card small {
+  color: #52685c !important;
+}
+
+.bh-stat-card strong,
+.bh-stat-card .bh-stat-pending {
+  color: var(--bh-green) !important;
+}
+
+/* Features */
+.bh-features {
+  background: #fff !important;
+}
+
+.bh-section-heading h2 {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-section-heading h2 span {
+  color: var(--bh-green) !important;
+}
+
+.bh-section-heading > p {
+  color: var(--bh-muted) !important;
+}
+
+.bh-feature-card,
+.bh-feature-card:first-child,
+.bh-feature-card:last-child {
+  background: #fff !important;
+  color: var(--bh-text) !important;
+  border: 1px solid var(--bh-border) !important;
+}
+
+.bh-feature-card h3,
+.bh-feature-card:first-child h3,
+.bh-feature-card:last-child h3 {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-feature-card p,
+.bh-feature-card:first-child p,
+.bh-feature-card:last-child p {
+  color: #596d61 !important;
+}
+
+.bh-feature-icon,
+.bh-feature-card button {
+  color: var(--bh-green) !important;
+}
+
+/* Coverage */
+.bh-coverage {
+  background: #edf6ef !important;
+}
+
+.bh-coverage h2,
+.bh-coverage h2 span {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-coverage p {
+  color: #52685c !important;
+}
+
+.bh-coverage-stats div {
+  background: #fff !important;
+  border: 1px solid var(--bh-border) !important;
+  border-radius: 12px;
+}
+
+.bh-coverage-stats strong {
+  color: var(--bh-green) !important;
+}
+
+.bh-coverage-stats span {
+  color: #52685c !important;
+}
+
+/* About */
+.bh-about {
+  background: #fff !important;
+}
+
+.bh-about h2,
+.bh-about h2 span {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-about p {
+  color: #52685c !important;
+}
+
+/* Footer */
+.bh-footer {
+  background: #103f2c !important;
+  color: #fff !important;
+}
+
+.bh-footer p,
+.bh-footer small,
+.bh-footer a {
+  color: #e5f1e8 !important;
+}
+
+.bh-footer a[href="/privacy"],
+.bh-footer a[href="/terms"],
+.bh-footer a[href="/contact"],
+.bh-footer a[href="/about"] {
+  background: #fff !important;
+  color: var(--bh-green-dark) !important;
+  border: 1px solid #dce9df !important;
+  border-radius: 7px;
+}
+
+.bh-footer a:hover {
+  color: #e5bd68 !important;
+}
+
+/* Workspace */
+.bh-workspace-content {
+  background: #f5f8f6 !important;
+  color: var(--bh-text) !important;
+}
+
+.bh-workspace-content h1,
+.bh-workspace-content h2,
+.bh-workspace-content h3,
+.section-heading h2 {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-workspace-content label,
+.form-group label {
+  color: #345444 !important;
+}
+
+.bh-workspace-content input,
+.bh-workspace-content select,
+.bh-workspace-content textarea {
+  background: #fff !important;
+  color: #18352a !important;
+  border: 1px solid #cbded0 !important;
+}
+
+.bh-workspace-content input::placeholder,
+.bh-workspace-content textarea::placeholder {
+  color: #788a7e !important;
+}
+
+.secondary-button {
+  background: #fff !important;
+  color: var(--bh-green-dark) !important;
+  border: 1px solid #cbded0 !important;
+}
+
+/* Legal pages */
+.bh-legal-page {
+  background: #f7faf8 !important;
+  color: var(--bh-text) !important;
+}
+
+.bh-legal-page h1,
+.bh-legal-page h2 {
+  color: var(--bh-green-dark) !important;
+}
+
+.bh-legal-page p,
+.bh-legal-page li {
+  color: #52685c !important;
+}
+
+.bh-legal-note {
+  background: #eaf5ee !important;
+  color: var(--bh-green-dark) !important;
+  border-left-color: var(--bh-green) !important;
+}
+
+.bh-legal-back {
+  background: var(--bh-green) !important;
+  color: #fff !important;
+  border-color: var(--bh-green) !important;
+}
+
+/* Mobile overflow protection */
+.bh-map-card,
+.bh-feature-card,
+.bh-stat-card,
+.search-card,
+.result-card {
+  min-width: 0;
+}
+
+@media (max-width: 800px) {
+  .bh-floating-tag {
+    right: 0;
+  }
 }
