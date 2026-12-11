@@ -1524,3 +1524,80 @@ body,
   background: #f1d28b;
   transform: translateY(-2px);
 }
+/* BHUMIQ Dashboard Statistics */
+
+.bh-dashboard-stats {
+  padding: 72px 8%;
+  background: #101c30;
+}
+
+.bh-stats-heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.bh-stats-heading h2 {
+  color: #fff;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.bh-stats-heading p {
+  color: #b8c4d6;
+}
+
+.bh-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.bh-stat-card {
+  background: #17263d;
+  border: 1px solid rgba(212, 175, 99, 0.3);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+}
+
+.bh-stat-card span {
+  color: #d4af63;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.bh-stat-card strong {
+  color: #fff;
+  font-size: 34px;
+}
+
+.bh-stat-card small {
+  color: #b8c4d6;
+  font-size: 13px;
+}
+
+.bh-stat-card .bh-stat-pending {
+  font-size: 24px;
+  color: #f0c979;
+}
+
+@media (max-width: 900px) {
+  .bh-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .bh-dashboard-stats {
+    padding: 48px 6%;
+  }
+
+  .bh-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

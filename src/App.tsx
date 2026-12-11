@@ -346,6 +346,41 @@ if (isTermsPage) return <TermsConditions />
               <span>BULK WORKFLOW</span>
             </section>
 
+<section className="bh-dashboard-stats">
+  <div className="bh-stats-heading">
+    <span className="bh-eyebrow">BHUMIQ OVERVIEW</span>
+    <h2>Platform at a Glance</h2>
+    <p>Your Tamil Nadu land search workspace.</p>
+  </div>
+
+  <div className="bh-stats-grid">
+    <div className="bh-stat-card">
+      <span>District Coverage</span>
+      <strong>38</strong>
+      <small>Tamil Nadu districts</small>
+    </div>
+
+    <div className="bh-stat-card">
+      <span>Village Entries</span>
+      <strong>{villages.length.toLocaleString('en-IN')}</strong>
+      <small>Dataset entries loaded</small>
+    </div>
+
+    <div className="bh-stat-card">
+      <span>Bulk Capacity</span>
+      <strong>500</strong>
+      <small>Records per import</small>
+    </div>
+
+    <div className="bh-stat-card">
+      <span>Government Data</span>
+      <strong className="bh-stat-pending">Pending</strong>
+      <small>Authorization required</small>
+    </div>
+  </div>
+</section>
+
+
             <section className="bh-features" id="features">
               <div className="bh-section-heading">
                 <span className="bh-eyebrow">WHAT BHUMIQ OFFERS</span>
