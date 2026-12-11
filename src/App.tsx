@@ -6,6 +6,7 @@ import jsPDF from 'jspdf'
 import BulkSearch from './BulkSearch'
 import './App.css'
 import { getDistricts, searchLand } from './api'
+import ContactUs from './ContactUs'
 
 type VillageRecord = {
   State: string
@@ -25,6 +26,9 @@ type SearchRecord = {
 function App() {
   const isPrivacyPage = window.location.pathname === '/privacy'
   const isTermsPage = window.location.pathname === '/terms'
+  const isContactPage = window.location.pathname === '/contact'
+
+if (isContactPage) return <ContactUs />
 
 if (isTermsPage) return <TermsConditions />
   if (isPrivacyPage) return <PrivacyPolicy />
@@ -460,6 +464,7 @@ if (isTermsPage) return <TermsConditions />
             </small>
             <a href="/privacy">Privacy Policy</a>
             <a href="/terms">Terms & Conditions</a>
+            <a href="/contact">Contact Us</a>
           </footer>
         </>
       ) : (
