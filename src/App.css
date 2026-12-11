@@ -1448,3 +1448,22 @@ body,
   transform: translateY(-2px);
   box-shadow: 0 5px 18px rgba(212, 175, 99, 0.25);
 }
+.bh-footer a[href="/privacy"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 18px;
+  margin: 8px 0;
+  background: linear-gradient(135deg, #d4af63, #b58a3a);
+  color: #101a2c !important;
+  border: 1px solid #e5c77e;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: 0.25s ease;
+}
+
+.bh-footer a[href="/privacy"]:hover {
+  background: #f1d28b;
+  transform: translateY(-2px);
+}
