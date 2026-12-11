@@ -1,4 +1,5 @@
 
+import PrivacyPolicy from './PrivacyPolicy'
 import { useEffect, useMemo, useState } from 'react'
 import Papa from 'papaparse'
 import jsPDF from 'jspdf'
@@ -22,6 +23,8 @@ type SearchRecord = {
 }
 
 function App() {
+  const isPrivacyPage = window.location.pathname === '/privacy'
+
   const [villages, setVillages] = useState<VillageRecord[]>([])
   const [loadingVillages, setLoadingVillages] = useState(true)
 
@@ -37,6 +40,11 @@ function App() {
   const [searchRecord, setSearchRecord] = useState<SearchRecord | null>(null)
 
   useEffect(() => {
+    if (isPrivacyPage) {
+      setLoadingVillages(false)
+      return
+    }
+
     fetch('/data/tamil_nadu_villages.csv')
       .then((response) => {
         if (!response.ok) throw new Error('Village dataset could not be loaded')
@@ -56,15 +64,17 @@ function App() {
       })
       .catch((error) => console.error('Village data error:', error))
       .finally(() => setLoadingVillages(false))
-  }, [])
+  }, [isPrivacyPage])
 
   useEffect(() => {
+    if (isPrivacyPage) return
+
     getDistricts()
       .then((districtList) => {
         console.log('Backend connected! District count:', districtList.length)
       })
       .catch((error) => console.error('Backend connection error:', error))
-  }, [])
+  }, [isPrivacyPage])
 
   const districts = useMemo(
     () => [...new Set(villages.map((item) => item.District))].sort(),
@@ -200,6 +210,10 @@ function App() {
     )
 
     pdf.save(`BHUMIQ-Report-${searchRecord.surveyNumber}.pdf`)
+  }
+
+  if (isPrivacyPage) {
+    return <PrivacyPolicy />
   }
 
   return (
@@ -440,6 +454,7 @@ function App() {
               © 2026 BHUMIQ · Tamil Nadu Edition · Independent platform, not a
               government website.
             </small>
+            <a href="/privacy">Privacy Policy</a>
           </footer>
         </>
       ) : (
