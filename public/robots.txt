@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://bhumiq-land-intelligence.vercel.app/sitemap.xml
