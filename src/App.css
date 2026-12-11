@@ -1378,3 +1378,53 @@ body,
 .bh-feature-card:last-child .bh-feature-icon {
   color: #b58a3a !important;
 }
+/* BHUMIQ Privacy Policy Page */
+
+.bh-legal-page {
+  min-height: 100vh;
+  padding: 60px 8%;
+  background: #0b1424;
+  color: #e2e8f0;
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
+}
+
+.bh-legal-page h1 {
+  color: #d4af63;
+  font-size: 42px;
+  margin: 35px 0 10px;
+}
+
+.bh-legal-page h2 {
+  color: #e3bd70;
+  font-size: 21px;
+  margin-top: 30px;
+}
+
+.bh-legal-page p,
+.bh-legal-page li {
+  color: #cbd5e1;
+  font-size: 15px;
+}
+
+.bh-legal-page ul {
+  padding-left: 25px;
+}
+
+.bh-legal-back {
+  color: #d4af63;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.bh-legal-back:hover {
+  color: #fff;
+}
+
+.bh-legal-note {
+  margin-top: 40px;
+  padding: 18px;
+  border-left: 3px solid #d4af63;
+  background: #142238;
+  border-radius: 6px;
+}
