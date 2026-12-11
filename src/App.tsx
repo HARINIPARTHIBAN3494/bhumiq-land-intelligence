@@ -7,6 +7,7 @@ import BulkSearch from './BulkSearch'
 import './App.css'
 import { getDistricts, searchLand } from './api'
 import ContactUs from './ContactUs'
+import AboutUs from './AboutUs'
 
 type VillageRecord = {
   State: string
@@ -27,6 +28,9 @@ function App() {
   const isPrivacyPage = window.location.pathname === '/privacy'
   const isTermsPage = window.location.pathname === '/terms'
   const isContactPage = window.location.pathname === '/contact'
+  const isAboutPage = window.location.pathname === '/about'
+
+if (isAboutPage) return <AboutUs />
 
 if (isContactPage) return <ContactUs />
 
@@ -465,6 +469,7 @@ if (isTermsPage) return <TermsConditions />
             <a href="/privacy">Privacy Policy</a>
             <a href="/terms">Terms & Conditions</a>
             <a href="/contact">Contact Us</a>
+            <a href="/about">About BHUMIQ</a>
           </footer>
         </>
       ) : (
