@@ -1,5 +1,5 @@
+const API_BASE_URL = 'https://bhumiq-api.onrender.com/api'
 
-const API_BASE_URL = 'http://localhost:5000/api'
 
 export async function getBackendStatus() {
   const response = await fetch(`${API_BASE_URL}/health`)
