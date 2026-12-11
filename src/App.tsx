@@ -1,4 +1,4 @@
-
+import TermsConditions from './TermsConditions'
 import PrivacyPolicy from './PrivacyPolicy'
 import { useEffect, useMemo, useState } from 'react'
 import Papa from 'papaparse'
@@ -24,6 +24,9 @@ type SearchRecord = {
 
 function App() {
   const isPrivacyPage = window.location.pathname === '/privacy'
+  const isTermsPage = window.location.pathname === '/terms'
+
+if (isTermsPage) return <TermsConditions />
   if (isPrivacyPage) return <PrivacyPolicy />
 
   const [villages, setVillages] = useState<VillageRecord[]>([])
@@ -456,6 +459,7 @@ function App() {
               government website.
             </small>
             <a href="/privacy">Privacy Policy</a>
+            <a href="/terms">Terms & Conditions</a>
           </footer>
         </>
       ) : (
